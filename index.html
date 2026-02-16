@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CLICKER GAME 😈</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      user-select: none;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    #score {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    #btn {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: #ff4d6d;
+      color: white;
+      font-size: 24px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px #c9184a;
+    }
+
+    #btn:active {
+      transform: translateY(10px);
+      box-shadow: 0 0 #c9184a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>CLICKER GAME 👹</h1>
+  <div id="score">Score: 0</div>
+  <button id="btn">CLICK ME 💥</button>
+
+  <script>
+    let score = 0;
+
+    const scoreText = document.getElementById("score");
+    const button = document.getElementById("btn");
+
+    button.onclick = () => {
+      score++;
+      scoreText.innerText = "Score: " + score;
+
+      if (score === 10) alert("🔥 NICE! 10 CLICKS!");
+      if (score === 50) alert("👺 WOI 50 CLICKS!");
+      if (score === 100) alert("💀 100?! TOUCH GRASS");
+    };
+  </script>
+
+</body>
+</html>
